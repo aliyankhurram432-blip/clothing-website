@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A mobile-first clothing storefront concept with limited streetwear drops, modern professional catalog tools, and shoppable video moments."
+    />
+    <title>ThreadHaus | Streetwear Drop & Modern Essentials</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Main navigation">
+      <a class="brand" href="#hero" aria-label="ThreadHaus home">ThreadHaus</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#drop">Limited Drop</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#fit">Find My Fit</a>
+        <a href="#video">Video Shop</a>
+      </nav>
+      <a class="cart-pill" href="#checkout" aria-label="View cart with three highlighted items">Cart · 3</a>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Imported premium menswear · SS26</p>
+          <h1>Street-ready drops with professional-grade details.</h1>
+          <p>
+            Build hype with oversized silhouettes, low-stock urgency, shoppable motion,
+            and a clean catalog that still feels premium on a phone.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#drop">Shop the drop</a>
+            <a class="button button-secondary" href="#catalog">Explore essentials</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-label="Model wearing an oversized black jacket and wide-leg trousers">
+          <img
+            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80"
+            alt="Model posing in a dark oversized streetwear outfit"
+          />
+          <div class="drop-card" aria-live="polite">
+            <span>Limited Drop closes in</span>
+            <strong id="countdown">04:00:00</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="drop-section" id="drop" aria-labelledby="drop-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Streetwear drop</p>
+            <h2 id="drop-title">Raw visuals, bold type, instant bundles.</h2>
+          </div>
+          <p>
+            Pair hero items into complete outfits so shoppers can add the tee, pants,
+            loafers, and watch without hunting across product pages.
+          </p>
+        </div>
+
+        <div class="look-grid">
+          <article class="look-card featured-look">
+            <img
+              src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80"
+              alt="Model wearing a monochrome streetwear outfit"
+            />
+            <div class="look-overlay">
+              <span class="badge">Shop the full look</span>
+              <h3>After-dark uniform</h3>
+              <p>Graphic tee, wide-leg denim, square watch, leather loafers.</p>
+              <button class="button button-light" data-bundle-button>Add bundle · $286</button>
+            </div>
+          </article>
+
+          <div class="bundle-panel" aria-label="Look the Part bundle contents">
+            <h3>Look the Part Bundle</h3>
+            <ul class="bundle-list">
+              <li>
+                <span class="swatch black" aria-hidden="true"></span>
+                Oversized Ink Tee
+                <strong>$64</strong>
+              </li>
+              <li>
+                <span class="swatch denim" aria-hidden="true"></span>
+                Washed Wide-Leg Denim
+                <strong>$118</strong>
+              </li>
+              <li>
+                <span class="swatch leather" aria-hidden="true"></span>
+                Matte Loafer
+                <strong>$82</strong>
+              </li>
+              <li>
+                <span class="swatch steel" aria-hidden="true"></span>
+                Square Link Watch
+                <strong>$22</strong>
+              </li>
+            </ul>
+            <p class="stock-alert">Only 6 size-L bundles left</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="catalog" aria-labelledby="catalog-title">
+        <div class="section-heading centered">
+          <p class="eyebrow">Modern professional catalog</p>
+          <h2 id="catalog-title">Clean bento cards built around fabric, fit, and filtering.</h2>
+        </div>
+
+        <div class="filter-bar" aria-label="Advanced product filters">
+          <button class="filter active">All</button>
+          <button class="filter">Size M</button>
+          <button class="filter">Oversized</button>
+          <button class="filter">Slim</button>
+          <button class="filter">Cotton</button>
+          <button class="filter">Wool blend</button>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card tall-card">
+            <span class="badge low-stock">Stock running low</span>
+            <div class="zoom-frame">
+              <img
+                src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=800&q=80"
+                alt="Crisp white dress shirt hanging on a rail"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Oxford Texture Shirt</h3>
+              <p>Breathable cotton weave with soft collar structure.</p>
+              <div class="product-meta">
+                <span>$78</span>
+                <div class="swatches" aria-label="Available colors: white, sand, navy">
+                  <span class="swatch white"></span>
+                  <span class="swatch sand"></span>
+                  <span class="swatch navy"></span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="zoom-frame">
+              <img
+                src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80"
+                alt="Tailored trousers folded on a neutral surface"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Tailored Utility Trouser</h3>
+              <p>Relaxed taper, hidden elastic waist, wrinkle-resistant twill.</p>
+              <div class="product-meta">
+                <span>$96</span>
+                <div class="swatches" aria-label="Available colors: olive, charcoal">
+                  <span class="swatch olive"></span>
+                  <span class="swatch charcoal"></span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card dark-card">
+            <span class="badge">Out-of-stock items hidden</span>
+            <h3>Inventory sync ready</h3>
+            <p>
+              The storefront messaging highlights only live, purchasable stock so customers
+              never reach a dead checkout path.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="fit-section" id="fit" aria-labelledby="fit-title">
+        <div class="fit-copy">
+          <p class="eyebrow">Interactive size guide</p>
+          <h2 id="fit-title">Find My Fit before they return the box.</h2>
+          <p>
+            Shoppers enter height and weight to receive a practical recommendation for
+            oversized, regular, and slim silhouettes.
+          </p>
+        </div>
+        <form class="fit-card" id="fit-form">
+          <label>
+            Height
+            <select id="height" name="height">
+              <option value="short">Under 5'8"</option>
+              <option value="average" selected>5'8" – 6'0"</option>
+              <option value="tall">Over 6'0"</option>
+            </select>
+          </label>
+          <label>
+            Weight
+            <select id="weight" name="weight">
+              <option value="light">Under 155 lb</option>
+              <option value="medium" selected>155 – 195 lb</option>
+              <option value="heavy">Over 195 lb</option>
+            </select>
+          </label>
+          <button class="button button-primary" type="submit">Find my fit</button>
+          <output id="fit-result" for="height weight">Recommended: Medium · regular fit</output>
+        </form>
+      </section>
+
+      <section class="video-section" id="video" aria-labelledby="video-title">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Video-first mobile shop</p>
+            <h2 id="video-title">A product feed that feels made for thumbs.</h2>
+          </div>
+          <p>
+            Vertical cards, motion prompts, and real-customer social proof make the shop
+            feel closer to a social feed than a static catalog.
+          </p>
+        </div>
+
+        <div class="video-feed">
+          <article class="video-card">
+            <img
+              src="https://images.unsplash.com/photo-1488161628813-04466f872be2?auto=format&fit=crop&w=700&q=80"
+              alt="Model moving in a textured overshirt"
+            />
+            <button class="play-button" aria-label="Play five second fabric movement clip">▶</button>
+            <span>Shoppable clip · Overshirt</span>
+          </article>
+          <article class="video-card">
+            <img
+              src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80"
+              alt="Model walking in wide-leg pants"
+            />
+            <button class="play-button" aria-label="Play five second drape clip">▶</button>
+            <span>Shoppable clip · Wide-leg pant</span>
+          </article>
+          <article class="social-card">
+            <p class="eyebrow">Instagram shop</p>
+            <h3>#ThreadHausFits</h3>
+            <p>Live customer outfit tiles are ready to connect to a social commerce feed.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside class="mobile-checkout" id="checkout" aria-label="Sticky mobile checkout">
+      <div>
+        <span>Drop bundle</span>
+        <strong>$286</strong>
+      </div>
+      <button class="button button-primary">Buy now</button>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Bundle added to cart.</div>
+    <script src="script.js"></script>
+  </body>
+</html>
